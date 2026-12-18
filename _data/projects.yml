@@ -25,20 +25,24 @@
     - Presented pilot results to Legal, Finance, and People leadership, shaping the company's AI policy
   tags: [AI, MCP, Azure, Governance]
 
-- title: GrokBot, AI-assisted service desk in HaloITSM
+- title: Grok-Bot, AI automation for security operations
   context: Sol de Janeiro
   years: 2024 – Present
   featured: true
   summary: >-
-    Built GrokBot to take repetitive work off the service desk. It summarizes
-    tickets and drafts replies inside HaloITSM, and resolves routine requests
-    on its own, so the team spends its time on the problems that need a person.
+    Built Grok-Bot to automate the repetitive side of security operations:
+    patch management reporting, reminding users to update and restart,
+    publishing endpoint status reports, and handling phishing emails that
+    users report in Microsoft Defender. It also takes routine work off the
+    service desk in HaloITSM.
   highlights:
-    - Summarizes each ticket so technicians get the full picture at a glance
-    - Drafts suggested replies for the team to review and send
-    - Resolves routine requests on its own, end to end
+    - Generates patch management reports automatically
+    - Emails end users when updates are waiting, prompting them to apply them with a restart
+    - Builds and posts endpoint status reports based on patch data
+    - Automates the handling of user-submitted phishing emails in Microsoft Defender
+    - Summarizes HaloITSM tickets, drafts replies, and resolves routine requests on its own
   # results: "Add a real outcome here, e.g. hours saved per week or share of tickets resolved automatically"
-  tags: [AI, Automation, HaloITSM, Service Desk]
+  tags: [AI, Security Automation, Patch Management, Defender, HaloITSM]
 
 # Add specifics here: what the agents do, which teams use them, and what they connect to.
 - title: Agentic workflows in Microsoft Copilot Studio

@@ -1,4 +1,4 @@
-# William Yu — personal website
+# Billy Yu — personal website
 
 A small Jekyll site, ready for free hosting on GitHub Pages. Nothing here is published yet.
 

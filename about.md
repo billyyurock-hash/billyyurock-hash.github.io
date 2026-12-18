@@ -2,13 +2,13 @@
 layout: default
 title: About
 permalink: /about/
-description: About William Yu, an IT leader in New York with 20+ years across security, infrastructure, and practical AI.
+description: About Billy Yu, an IT leader in New York with 20+ years across security, infrastructure, and practical AI.
 ---
 <div class="wrap page-intro">
   {% include section-head.html num="01" kicker="About me" title="My biography" level="h1" %}
   <div class="sec-body">
     <figure class="about-portrait">
-      <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of William Yu" width="430" height="610">
+      <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of Billy Yu" width="430" height="610">
       <figcaption>New York, NY</figcaption>
     </figure>
     <div class="col-main prose" markdown="1">

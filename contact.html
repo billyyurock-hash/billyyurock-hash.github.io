@@ -1,0 +1,62 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+description: Get in touch with William Yu.
+scripts:
+  - /assets/js/contact.js
+---
+<div class="wrap contact">
+  <header class="page-head">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's talk</h1>
+    <p class="lede">Questions about something I wrote, a project you're working on, or just want to say hello? Send a note.</p>
+  </header>
+
+  <div class="contact-grid">
+    <form class="card contact-form" id="contact-form" action="mailto:{{ site.email }}" method="post" enctype="text/plain" data-to="{{ site.email }}" novalidate>
+      <div class="field">
+        <label for="cf-name">Your name</label>
+        <input id="cf-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="cf-email">Your email <span class="optional">(so I can reply)</span></label>
+        <input id="cf-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="cf-subject">Subject <span class="optional">(optional)</span></label>
+        <input id="cf-subject" name="subject" type="text">
+      </div>
+      <div class="field">
+        <label for="cf-message">Message</label>
+        <textarea id="cf-message" name="message" rows="7" required></textarea>
+      </div>
+      <p class="form-error" id="cf-error" role="alert" hidden></p>
+      <button class="button" type="submit">Open in my email app</button>
+      <p class="form-note">This opens your own email app with your message ready to send. Nothing is sent or stored by this site.</p>
+      <div class="form-fallback" id="cf-fallback" hidden>
+        <p><strong>Email app didn't open?</strong> Copy your message and send it to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+        <button class="button ghost small" type="button" id="cf-copy">Copy message</button>
+        <span class="copy-status" id="cf-copy-status" role="status"></span>
+      </div>
+    </form>
+
+    <aside class="contact-aside">
+      <h2>Other ways to reach me</h2>
+      <ul class="contact-links">
+        <li>
+          <span class="contact-label">Email</span>
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </li>
+        <li>
+          <span class="contact-label">LinkedIn</span>
+          <a href="{{ site.linkedin }}" rel="me noopener">linkedin.com/in/william-yu</a>
+        </li>
+        <li>
+          <span class="contact-label">Based in</span>
+          New York, NY
+        </li>
+      </ul>
+    </aside>
+  </div>
+</div>

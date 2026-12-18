@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------
+# Site settings. Edit these, then restart the local preview
+# (changes to this file are not picked up while it is running).
+# ---------------------------------------------------------------
+
+title: William Yu
+tagline: IT leader in New York
+description: >-
+  William Yu is an IT leader in New York with 20+ years building and running
+  IT for fast-growing consumer and creative brands. Projects, notes, and
+  what I'm learning about security, infrastructure, and practical AI.
+lang: en
+
+author:
+  name: William Yu
+
+# Shown on the Contact page and in the footer.
+email: williamdyu@icloud.com
+linkedin: https://www.linkedin.com/in/william-yu-1325a8157
+
+# When you publish, set url to your site's address, for example
+#   url: "https://your-github-username.github.io"
+# Leave baseurl empty if the repository is named your-github-username.github.io.
+# If you use any other repository name, set baseurl to "/that-name".
+url: "https://billyyurock-hash.github.io"
+baseurl: ""
+
+# Top navigation, in order.
+nav:
+  - title: About
+    url: /about/
+  - title: Projects
+    url: /projects/
+  - title: Blog
+    url: /blog/
+  - title: Contact
+    url: /contact/
+
+# Blog posts: every file in _posts gets the post layout automatically.
+permalink: /blog/:year/:month/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache

@@ -1,0 +1,16 @@
+{% assign p = include.project %}
+<article class="card project-card">
+  <p class="card-meta">{{ p.context }} · {{ p.years }}</p>
+  <h3>{% if p.link %}<a href="{{ p.link | relative_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p>{{ p.summary }}</p>
+  {% if include.full and p.highlights %}
+  <ul class="highlights">
+    {% for h in p.highlights %}<li>{{ h }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if p.tags %}
+  <ul class="tags" aria-label="Tags">
+    {% for t in p.tags %}<li>{{ t }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</article>

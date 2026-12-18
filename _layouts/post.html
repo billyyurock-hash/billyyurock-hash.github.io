@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign words = content | strip_html | number_of_words %}
+{% assign minutes = words | divided_by: 200 | at_least: 1 %}
+<article class="wrap narrow post">
+  <header class="page-head">
+    <p class="eyebrow">
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <span aria-hidden="true">/</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span aria-hidden="true">·</span>
+      {{ minutes }} min read
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    {% if page.tags.size > 0 %}
+    <ul class="tags" aria-label="Tags">
+      {% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </header>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <footer class="post-foot">
+    <p>Thanks for reading. If this was useful, or you see it differently, <a href="{{ '/contact/' | relative_url }}">I'd like to hear from you</a>.</p>
+    <nav class="post-nav" aria-label="More posts">
+      {% if page.previous %}
+      <a class="post-nav-link" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-label">Older</span>
+        <span>{{ page.previous.title }}</span>
+      </a>
+      {% else %}<span></span>{% endif %}
+      {% if page.next %}
+      <a class="post-nav-link next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav-label">Newer</span>
+        <span>{{ page.next.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
+  </footer>
+</article>

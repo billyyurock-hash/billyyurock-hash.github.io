@@ -1,0 +1,64 @@
+---
+layout: default
+title: About
+permalink: /about/
+description: About William Yu, an IT leader in New York with 20+ years across security, infrastructure, and practical AI.
+---
+<div class="wrap about" markdown="1">
+  <header class="page-head about-head">
+    <div>
+      <p class="eyebrow">About</p>
+      <h1>Hi, I'm William.</h1>
+      <p class="lede">I'm an IT leader in New York. I like building the systems people never have to think about, so they can get on with the work they care about.</p>
+    </div>
+    <img class="about-photo" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of William Yu" width="430" height="610">
+  </header>
+
+  <div class="prose" markdown="1">
+
+I started out in advertising agencies, keeping edit suites, SANs, and render workstations running for creative teams on deadline. That's where I learned that good IT is mostly invisible: the work just flows.
+
+Over 20+ years that grew into owning the whole IT function. Today I'm **Director of IT Operations at [Sol de Janeiro](https://soldejaneiro.com)** (L'Occitane Group), one of the fastest-growing brands in prestige beauty. I look after the roadmap, infrastructure, cybersecurity, identity, SaaS and ecommerce platforms, vendors, and budget, and I lead a hands-on IT team I'm proud of.
+
+Lately I've been spending a lot of time on **practical AI**: running pilots, building agents and MCP servers, and figuring out the guardrails that let a company say "yes" to AI without losing sleep over security. This site is where I share what I'm learning about that and everything else.
+
+<!--
+  Want to make this page more personal? Add a short paragraph here about life
+  outside work: hobbies, what you're reading, where you grew up, or what got
+  you into computers in the first place.
+-->
+
+## What I work on
+
+- **Security and compliance:** Zero Trust, identity and device trust, detection and response, ISO 27001
+- **Infrastructure:** networks, storage, cloud, and the offices people actually work in
+- **Practical AI and automation:** agents, MCP servers, and the governance around them
+- **Leadership:** IT strategy and roadmaps, vendor and MSP partnerships, and growing a team
+
+## Where I've worked
+
+<ol class="timeline">
+  <li><span class="tl-years">2024 – now</span><span class="tl-role"><strong>Director of IT Operations</strong> · Sol de Janeiro (L'Occitane Group), New York</span></li>
+  <li><span class="tl-years">2020 – 2024</span><span class="tl-role"><strong>Director, IT Infrastructure</strong> · Known Global, New York</span></li>
+  <li><span class="tl-years">2018 – 2020</span><span class="tl-role"><strong>Senior Systems Engineer</strong> · Nu-Geometry Productions, Los Angeles</span></li>
+  <li><span class="tl-years">2013 – 2017</span><span class="tl-role"><strong>Post Production Tech Supervisor</strong> · Edelman</span></li>
+  <li><span class="tl-years">2008 – 2013</span><span class="tl-role"><strong>Systems Administrator</strong> · BBDO</span></li>
+  <li><span class="tl-years">2003 – 2008</span><span class="tl-role"><strong>Systems Administrator</strong> · J. Walter Thompson</span></li>
+</ol>
+
+**Education:** B.S. in Computer Science, Rutgers University.
+
+## Tools I reach for
+
+<ul class="tags tags-lg">
+  <li>Zscaler</li><li>CrowdStrike</li><li>Microsoft Defender XDR</li><li>Purview</li>
+  <li>JumpCloud</li><li>Entra ID</li><li>Intune</li><li>Jamf</li><li>NinjaOne</li>
+  <li>Cisco Meraki</li><li>Arista</li><li>FortiGate</li><li>VMware</li><li>Azure</li>
+  <li>Microsoft 365</li><li>Shopify</li><li>SAP S/4HANA Cloud</li><li>Box</li>
+  <li>Claude</li><li>ChatGPT</li><li>Copilot Studio</li><li>MCP</li><li>PowerShell</li>
+</ul>
+
+Want the details? I'm happy to share my full resume. [Get in touch]({{ '/contact/' | relative_url }}) or find me on [LinkedIn]({{ site.linkedin }}).
+
+  </div>
+</div>

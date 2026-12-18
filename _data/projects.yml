@@ -1,0 +1,84 @@
+# Projects shown on the Projects page (in this order).
+# featured: true also puts a project on the home page (the first three are shown).
+# link is optional: add one to a write-up, repo, or blog post and the card links to it.
+#
+# Fields: title, context, years, summary, highlights (list), tags (list), featured, link
+
+- title: Practical AI agents with security-first guardrails
+  context: Sol de Janeiro
+  years: 2024 – Present
+  featured: true
+  summary: >-
+    Took AI from "should we?" to useful, safe tools: business pilots of Claude
+    and ChatGPT, then production agents and MCP servers that let teams work
+    with security tooling through natural language.
+  highlights:
+    - Gated access with SSO, read-only scopes, secrets in Key Vault, and audit logging from day one
+    - Built MCP servers on Azure Container Apps with Entra ID authentication
+    - Shared pilot results with Legal, Finance, and People leaders to help shape AI policy
+  tags: [AI, MCP, Azure, Governance]
+
+- title: Zero Trust security modernization
+  context: Sol de Janeiro
+  years: 2024 – Present
+  featured: true
+  summary: >-
+    Led an end-to-end modernization that brought identity, device trust,
+    network access, and threat detection together, improving visibility and
+    standardizing access controls across the company.
+  highlights:
+    - JumpCloud as unified identity provider and MDM (SSO, SCIM, MFA, device trust)
+    - Zscaler ZIA/ZPA for Zero Trust internet and private-app access
+    - CrowdStrike Falcon Complete MDR integrated with SIEM
+  tags: [Security, Identity, Zero Trust]
+
+- title: ISO 27001 certification
+  context: Known Global
+  years: 2020 – 2024
+  featured: true
+  summary: >-
+    Led the company to ISO 27001 certification by re-engineering IT processes,
+    policies, and the information security management system, raising
+    security maturity across global corporate and production teams.
+  highlights:
+    - Rebuilt policies and the management system to meet the standard
+    - Added vulnerability management and SIEM with automated patching to shorten remediation
+    - Designed Disaster Recovery and Business Continuity programs with business stakeholders
+  tags: [Compliance, ISO 27001, DR/BCP]
+
+- title: Headquarters build-out
+  context: Sol de Janeiro
+  years: 2024 – Present
+  summary: >-
+    Delivered the technology for a two-floor New York headquarters, end to end,
+    and oversaw the relocation of the UK office.
+  highlights:
+    - Meraki networking and Wi-Fi, Microsoft Teams Rooms and AV
+    - Verkada access control and cameras, managed print
+    - Box Enterprise migration replacing Dropbox and SharePoint
+  tags: [Infrastructure, Networking, Workplace]
+
+- title: Endpoint lifecycle, standardized
+  context: Sol de Janeiro
+  years: 2024 – Present
+  summary: >-
+    Brought 300+ macOS and Windows devices under one lifecycle: automated
+    deployment, patch policies, and configuration baselines that made
+    onboarding faster and devices more predictable.
+  highlights:
+    - NinjaOne and JumpCloud for deployment, patching, and baselines
+    - Automated setup that shortened new-hire onboarding
+  tags: [Endpoint, Automation, macOS, Windows]
+
+- title: High-performance storage for creative production
+  context: Known Global · Nu-Geometry · agency years
+  years: 2003 – 2024
+  summary: >-
+    Two decades of designing storage and networks for video, animation, and
+    post-production teams, from Xsan and SAN suites at advertising agencies to
+    clustered Isilon storage on high-bandwidth fiber, with failover for recovery.
+  highlights:
+    - Isilon OneFS clusters alongside TrueNAS and Synology on a fiber network
+    - Automated Isilon failover for disaster recovery
+    - Render farms across on-prem, AWS, and Azure compute
+  tags: [Storage, Networking, Media]

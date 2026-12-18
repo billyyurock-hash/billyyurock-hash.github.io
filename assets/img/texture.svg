@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <!-- Soft black-and-white texture used to fill the big display lettering. -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f5f1"/>
+      <stop offset=".55" stop-color="#d9d6d0"/>
+      <stop offset="1" stop-color="#9c9893"/>
+    </linearGradient>
+    <filter id="smoke" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.018" numOctaves="5" seed="11"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="gamma" amplitude="1.3" exponent="1.6" offset="0"/>
+        <feFuncG type="gamma" amplitude="1.3" exponent="1.6" offset="0"/>
+        <feFuncB type="gamma" amplitude="1.3" exponent="1.6" offset="0"/>
+        <feFuncA type="table" tableValues="0.75 0.75"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.18"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="500" fill="url(#g)"/>
+  <rect width="900" height="500" filter="url(#smoke)" style="mix-blend-mode:multiply"/>
+  <rect width="900" height="500" filter="url(#grain)"/>
+</svg>

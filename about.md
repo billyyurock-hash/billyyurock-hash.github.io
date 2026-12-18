@@ -4,17 +4,14 @@ title: About
 permalink: /about/
 description: About William Yu, an IT leader in New York with 20+ years across security, infrastructure, and practical AI.
 ---
-<div class="wrap about" markdown="1">
-  <header class="page-head about-head">
-    <div>
-      <p class="eyebrow">About</p>
-      <h1>Hi, I'm William.</h1>
-      <p class="lede">I'm an IT leader in New York. I like building the systems people never have to think about, so they can get on with the work they care about.</p>
-    </div>
-    <img class="about-photo" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of William Yu" width="430" height="610">
-  </header>
-
-  <div class="prose" markdown="1">
+<div class="wrap page-intro">
+  {% include section-head.html num="01" kicker="About me" title="My biography" level="h1" %}
+  <div class="sec-body">
+    <figure class="about-portrait">
+      <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of William Yu" width="430" height="610">
+      <figcaption>New York, NY</figcaption>
+    </figure>
+    <div class="col-main prose" markdown="1">
 
 I started out in advertising agencies, keeping edit suites, SANs, and render workstations running for creative teams on deadline. That's where I learned that good IT is mostly invisible: the work just flows.
 
@@ -60,5 +57,6 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
 
 Want the details? I'm happy to share my full resume. [Get in touch]({{ '/contact/' | relative_url }}) or find me on [LinkedIn]({{ site.linkedin }}).
 
+    </div>
   </div>
 </div>

@@ -1,13 +1,15 @@
 ---
 layout: default
 ---
-<div class="wrap narrow">
-  <header class="page-head">
-    {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
-    <h1>{{ page.title }}</h1>
-    {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
-  </header>
-  <div class="prose">
-    {{ content }}
+{% comment %}
+  General-purpose page layout for any extra Markdown page you add.
+  Front matter: title, and optionally num (e.g. "05") and kicker.
+{% endcomment %}
+<div class="wrap page-intro">
+  {% include section-head.html num=page.num kicker=page.kicker title=page.title level="h1" %}
+  <div class="sec-body">
+    <div class="col-main prose">
+      {{ content }}
+    </div>
   </div>
 </div>

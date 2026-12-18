@@ -4,10 +4,12 @@ title: Page not found
 permalink: /404.html
 sitemap: false
 ---
-<div class="wrap narrow">
-  <header class="page-head">
-    <p class="eyebrow">404</p>
-    <h1>That page isn't here</h1>
-    <p class="lede">It may have moved, or the link may be mistyped. Try the <a href="{{ '/' | relative_url }}">home page</a> or the <a href="{{ '/blog/' | relative_url }}">blog</a>.</p>
-  </header>
+<div class="wrap page-intro">
+  {% include section-head.html num="404" kicker="Lost?" title="Page not found" level="h1" %}
+  <div class="sec-body">
+    <div class="col-main">
+      <p class="lede">It may have moved, or the link may be mistyped.</p>
+      <div class="actions"><a class="button" href="{{ '/' | relative_url }}">Back home</a></div>
+    </div>
+  </div>
 </div>

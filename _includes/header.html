@@ -1,18 +1,24 @@
 <header class="site-header">
-  <div class="wrap header-inner">
-    <a class="wordmark" href="{{ '/' | relative_url }}">
-      <span class="wordmark-mark" aria-hidden="true">WY</span>
-      <span>{{ site.title }}</span>
-    </a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
-        {% for item in site.nav %}
-        {% assign active = false %}
-        {% if page.url == item.url %}{% assign active = true %}{% endif %}
-        {% if item.url == '/blog/' and page.layout == 'post' %}{% assign active = true %}{% endif %}
-        <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
-        {% endfor %}
-      </ul>
-    </nav>
+  <div class="header-inner">
+    <a class="wordmark" href="{{ '/' | relative_url }}">William <span>Yu</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
   </div>
+  <nav class="site-menu" id="site-menu" aria-label="Main">
+    <ol>
+      {% for item in site.nav %}
+      {% assign active = false %}
+      {% if page.url == item.url %}{% assign active = true %}{% endif %}
+      {% if item.url == '/blog/' and page.layout == 'post' %}{% assign active = true %}{% endif %}
+      <li>
+        <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>
+          <span class="menu-num" aria-hidden="true">0{{ forloop.index }}</span>
+          <span class="menu-label">{{ item.title }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </nav>
 </header>

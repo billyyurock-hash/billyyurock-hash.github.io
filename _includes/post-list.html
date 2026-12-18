@@ -9,6 +9,7 @@
         <span class="post-item-title">{{ post.title }}</span>
         <span class="post-item-summary">{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncatewords: 28 }}{% endif %}</span>
       </span>
+      <span class="post-item-arrow" aria-hidden="true">→</span>
     </a>
   </li>
   {% endfor %}

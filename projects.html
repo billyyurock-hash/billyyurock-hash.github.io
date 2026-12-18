@@ -4,15 +4,20 @@ title: Projects
 permalink: /projects/
 description: Selected projects by William Yu across security, infrastructure, and practical AI.
 ---
-<div class="wrap">
-  <header class="page-head">
-    <p class="eyebrow">Projects</p>
-    <h1>Things I've built and led</h1>
-    <p class="lede">A few of the projects I'm proudest of, from Zero Trust and ISO 27001 to AI agents and the storage behind creative production. Each one was a team effort.</p>
-  </header>
-  <div class="grid grid-2">
-    {% for project in site.data.projects %}
-      {% include project-card.html project=project full=true %}
-    {% endfor %}
+<div class="wrap page-intro">
+  {% include section-head.html num="02" kicker="What I've built" title="Projects" level="h1" %}
+  <div class="sec-body">
+    <div class="col-main">
+      <p class="lede">A few of the projects I'm proudest of, from Zero Trust and ISO 27001 to AI agents and the storage behind creative production. Each one was a team effort.</p>
+    </div>
   </div>
 </div>
+<section class="section" aria-label="Project list">
+  <div class="wrap">
+    <div class="grid grid-2">
+      {% for project in site.data.projects %}
+        {% include project-card.html project=project full=true num=forloop.index %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

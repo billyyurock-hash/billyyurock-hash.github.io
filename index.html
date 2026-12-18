@@ -3,59 +3,71 @@ layout: default
 main_class: home
 ---
 <section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-text">
-      <p class="eyebrow">{{ site.tagline }}</p>
-      <h1>I build and run IT for fast-growing brands, and write down what I learn along the way.</h1>
-      <p class="lede">
-        I'm William Yu, Director of IT Operations at Sol de Janeiro. For 20+ years I've worked
-        where technology meets creative and consumer businesses: security, infrastructure,
-        identity, and lately, putting AI to work safely.
-      </p>
-      <div class="actions">
-        <a class="button" href="{{ '/projects/' | relative_url }}">See what I've built</a>
-        <a class="button ghost" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+  <figure class="hero-photo">
+    <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of William Yu" width="430" height="610">
+  </figure>
+  <div class="hero-title">
+    <h1>
+      <span class="hero-first">William</span>
+      <span class="hero-last textured">Yu</span>
+    </h1>
+    <p class="kicker hero-tag">{{ site.tagline }}</p>
+  </div>
+  <a class="scroll-cue" href="#about">Scroll</a>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    {% include section-head.html num="01" kicker="About me" title="My biography" %}
+    <div class="sec-body">
+      <div class="col-main">
+        <p class="lede">I'm Director of IT Operations at Sol de Janeiro. For 20+ years I've worked where technology meets creative and consumer businesses: security, infrastructure, identity, and lately, putting AI to work safely.</p>
+        <p>I started out in advertising agencies keeping edit suites and storage running on deadline. Today I lead IT for one of the fastest-growing brands in prestige beauty. This site is where I share what I've built and what I'm learning along the way.</p>
+        <div class="actions">
+          <a class="more" href="{{ '/about/' | relative_url }}">Read more</a>
+        </div>
       </div>
     </div>
-    <figure class="hero-photo">
-      <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of William Yu" width="430" height="610">
-    </figure>
   </div>
 </section>
 
-<section class="band">
+<section class="section">
   <div class="wrap">
     <ul class="facts" aria-label="At a glance">
-      <li><span class="fact-num">20+</span><span class="fact-label">years in IT</span></li>
-      <li><span class="fact-num">300+</span><span class="fact-label">devices under one lifecycle</span></li>
-      <li><span class="fact-num">ISO 27001</span><span class="fact-label">certification led</span></li>
-      <li><span class="fact-num">Zero Trust</span><span class="fact-label">security, end to end</span></li>
+      <li><span class="fact-num">20+</span><span class="fact-label">Years in IT</span></li>
+      <li><span class="fact-num">300+</span><span class="fact-label">Devices managed</span></li>
+      <li><span class="fact-num">ISO 27001</span><span class="fact-label">Certification led</span></li>
+      <li><span class="fact-num">Zero Trust</span><span class="fact-label">End to end</span></li>
     </ul>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Selected projects</h2>
-      <a class="more" href="{{ '/projects/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
-    </div>
+    {% include section-head.html num="02" kicker="What I've built" title="Selected projects" %}
     <div class="grid">
       {% assign featured = site.data.projects | where: "featured", true %}
       {% for project in featured limit: 3 %}
-        {% include project-card.html project=project %}
+        {% include project-card.html project=project num=forloop.index %}
       {% endfor %}
     </div>
+    <div class="actions"><a class="more" href="{{ '/projects/' | relative_url }}">All projects</a></div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap narrow-left">
-    <div class="section-head">
-      <h2>Latest writing</h2>
-      <a class="more" href="{{ '/blog/' | relative_url }}">All posts <span aria-hidden="true">→</span></a>
-    </div>
+  <div class="wrap">
+    {% include section-head.html num="03" kicker="Journal" title="Latest writing" %}
     {% assign recent = site.posts | slice: 0, 3 %}
     {% include post-list.html posts=recent %}
+    <div class="actions"><a class="more" href="{{ '/blog/' | relative_url }}">All posts</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cta">
+    <p class="kicker">04 · Get in touch</p>
+    <h2>Have a question, or something to build?</h2>
+    <a class="button" href="{{ '/contact/' | relative_url }}">Send me a note</a>
   </div>
 </section>

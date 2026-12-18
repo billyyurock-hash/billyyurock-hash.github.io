@@ -12,7 +12,7 @@ A small Jekyll site, ready for free hosting on GitHub Pages. Nothing here is pub
 | Project cards | `_data/projects.yml` (`featured: true` puts one on the home page) |
 | Blog posts | `_posts/` |
 | Contact page | `contact.html` (form logic: `assets/js/contact.js`) |
-| Colors and fonts | the variables at the top of `assets/css/style.css` |
+| Colors and fonts | the variables at the top of `assets/css/site.css` |
 | Headshot | replace `assets/img/headshot.jpg` |
 
 ## Writing a blog post

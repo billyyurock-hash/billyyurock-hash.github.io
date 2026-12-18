@@ -1,84 +1,154 @@
-# Projects shown on the Projects page (in this order).
+# Projects shown on the Projects page (in this order; the cards are numbered 01, 02, …).
 # featured: true also puts a project on the home page (the first three are shown).
-# link is optional: add one to a write-up, repo, or blog post and the card links to it.
 #
-# Fields: title, context, years, summary, highlights (list), tags (list), featured, link
+# Fields:
+#   title, context, years, summary  – the basics
+#   highlights                      – bullet points (Projects page only)
+#   results                         – optional one-line outcome, shown in teal on the Projects page
+#   tags                            – short labels
+#   link                            – optional: makes the title a link (to a write-up, repo, etc.)
+#   featured                        – true to show on the home page
 
-- title: Practical AI agents with security-first guardrails
+- title: Secure AI adoption, from pilot to production
   context: Sol de Janeiro
   years: 2024 – Present
   featured: true
   summary: >-
-    Took AI from "should we?" to useful, safe tools: business pilots of Claude
-    and ChatGPT, then production agents and MCP servers that let teams work
-    with security tooling through natural language.
+    Led the company's move from "should we use AI?" to production AI agents,
+    with security designed in from day one: business pilots of Claude and
+    ChatGPT, then agents and MCP servers that connect AI to security
+    platforms like CrowdStrike and Mimecast.
   highlights:
-    - Gated access with SSO, read-only scopes, secrets in Key Vault, and audit logging from day one
-    - Built MCP servers on Azure Container Apps with Entra ID authentication
-    - Shared pilot results with Legal, Finance, and People leaders to help shape AI policy
+    - Ran Claude and ChatGPT business pilots gated by SSO, read-only scopes, Key Vault secrets, and audit logging
+    - Built production AI agents and MCP servers integrated with CrowdStrike and Mimecast on Azure Container Apps
+    - Secured integrations with Entra ID authentication and secrets in Azure Key Vault
+    - Presented pilot results to Legal, Finance, and People leadership, shaping the company's AI policy
   tags: [AI, MCP, Azure, Governance]
+
+- title: GrokBot, AI-assisted service desk in HaloITSM
+  context: Sol de Janeiro
+  years: 2024 – Present
+  featured: true
+  summary: >-
+    Built GrokBot to take repetitive work off the service desk. It summarizes
+    tickets and drafts replies inside HaloITSM, and resolves routine requests
+    on its own, so the team spends its time on the problems that need a person.
+  highlights:
+    - Summarizes each ticket so technicians get the full picture at a glance
+    - Drafts suggested replies for the team to review and send
+    - Resolves routine requests on its own, end to end
+  # results: "Add a real outcome here, e.g. hours saved per week or share of tickets resolved automatically"
+  tags: [AI, Automation, HaloITSM, Service Desk]
+
+# Add specifics here: what the agents do, which teams use them, and what they connect to.
+- title: Agentic workflows in Microsoft Copilot Studio
+  context: Sol de Janeiro
+  years: 2024 – Present
+  summary: >-
+    Brought agentic AI workflows to business teams with Microsoft Copilot
+    Studio, plus connectors that link those agents to the systems teams
+    already use.
+  highlights:
+    - Built Copilot Studio agentic workflows and connectors for business teams
+    - Delivered Writer AI Studio connectors alongside them
+  tags: [AI, Copilot Studio, Automation, Microsoft 365]
 
 - title: Zero Trust security modernization
   context: Sol de Janeiro
   years: 2024 – Present
   featured: true
   summary: >-
-    Led an end-to-end modernization that brought identity, device trust,
-    network access, and threat detection together, improving visibility and
-    standardizing access controls across the company.
+    Led an end-to-end security modernization for 200+ users across US and UK
+    offices: one identity and device-trust model, Zero Trust network access,
+    and 24/7 managed detection and response, improving threat visibility and
+    standardizing access controls company-wide.
   highlights:
     - JumpCloud as unified identity provider and MDM (SSO, SCIM, MFA, device trust)
     - Zscaler ZIA/ZPA for Zero Trust internet and private-app access
     - CrowdStrike Falcon Complete MDR integrated with SIEM
+    - Security operations with Microsoft Defender XDR, Purview DLP, Mimecast, DMARC, and DNSSEC
   tags: [Security, Identity, Zero Trust]
+
+- title: Endpoint lifecycle, standardized
+  context: Sol de Janeiro
+  years: 2024 – Present
+  summary: >-
+    Brought 500+ macOS and Windows devices under one lifecycle: automated
+    deployment, patch policies, and configuration baselines that made
+    onboarding faster and every device consistent from day one.
+  highlights:
+    - NinjaOne and JumpCloud for automated deployment, patching, and baselines
+    - One standard for macOS and Windows across offices
+    - Automated setup that shortened new-hire onboarding
+  tags: [Endpoint, Automation, macOS, Windows]
 
 - title: ISO 27001 certification
   context: Known Global
   years: 2020 – 2024
-  featured: true
   summary: >-
     Led the company to ISO 27001 certification by re-engineering IT processes,
-    policies, and the information security management system, raising
-    security maturity across global corporate and production teams.
+    policies, and the information security management system, while leading a
+    10-person team that kept global corporate and production operations at
+    99.9% uptime.
   highlights:
-    - Rebuilt policies and the management system to meet the standard
-    - Added vulnerability management and SIEM with automated patching to shorten remediation
+    - Rebuilt policies, processes, and the management system to meet the standard
+    - Rolled out Rapid7 vulnerability management and SIEM with Automox automated patching, significantly shortening remediation
     - Designed Disaster Recovery and Business Continuity programs with business stakeholders
-  tags: [Compliance, ISO 27001, DR/BCP]
+    - Deployed Intune and Jamf, and a phased hybrid identity rollout across multiple sites
+  results: Certified, with 99.9% uptime across global operations
+  tags: [Compliance, ISO 27001, Rapid7, DR/BCP]
 
 - title: Headquarters build-out
   context: Sol de Janeiro
   years: 2024 – Present
   summary: >-
-    Delivered the technology for a two-floor New York headquarters, end to end,
-    and oversaw the relocation of the UK office.
+    Delivered the technology for a two-floor New York headquarters end to end,
+    oversaw the relocation of the UK office, and moved the company's files to
+    a single enterprise platform.
   highlights:
     - Meraki networking and Wi-Fi, Microsoft Teams Rooms and AV
     - Verkada access control and cameras, managed print
     - Box Enterprise migration replacing Dropbox and SharePoint
   tags: [Infrastructure, Networking, Workplace]
 
-- title: Endpoint lifecycle, standardized
+- title: Ecommerce platforms and UK expansion
   context: Sol de Janeiro
   years: 2024 – Present
   summary: >-
-    Brought 300+ macOS and Windows devices under one lifecycle: automated
-    deployment, patch policies, and configuration baselines that made
-    onboarding faster and devices more predictable.
+    Supported the brand's growth online: took the Shopify storefront into the
+    UK, kept payments compliant, and put the business platforms behind single
+    sign-on.
   highlights:
-    - NinjaOne and JumpCloud for deployment, patching, and baselines
-    - Automated setup that shortened new-hire onboarding
-  tags: [Endpoint, Automation, macOS, Windows]
+    - UK expansion with Shopify Markets, plus Shopify Payments compliance remediation
+    - Access governance for agencies and staff, and support for the 2026 storefront revamp
+    - Single sign-on for SAP S/4HANA Cloud, Gorgias, and Riskified
+  tags: [Ecommerce, Shopify, SAP, SSO]
+
+- title: IT strategy, team, and vendor partnerships
+  context: Sol de Janeiro
+  years: 2024 – Present
+  summary: >-
+    Wrote and delivered the IT roadmap across security and compliance,
+    infrastructure, and service management, on time and under budget, while
+    building the team and the partnerships to carry it.
+  highlights:
+    - Roadmap aligned with executive priorities and delivered on time and under budget
+    - Lead and develop the IT team, and restructured roles so senior staff own infrastructure and modernization
+    - MSP partnership for identity and security engineering
+    - Negotiated MSAs and contracts with Legal and Procurement (CDW, DocuSign, Xerox, Azure Marketplace), and consolidated Azure licensing to control cost
+  results: Roadmap delivered on time and under budget
+  tags: [Leadership, Strategy, Vendors, Budget]
 
 - title: High-performance storage for creative production
   context: Known Global · Nu-Geometry · agency years
   years: 2003 – 2024
   summary: >-
-    Two decades of designing storage and networks for video, animation, and
-    post-production teams, from Xsan and SAN suites at advertising agencies to
-    clustered Isilon storage on high-bandwidth fiber, with failover for recovery.
+    Two decades of building storage, networks, and compute for video,
+    animation, and post-production teams, growing from 60 TB Xsan arrays at
+    advertising agencies to clustered Dell Isilon storage on high-bandwidth fiber.
   highlights:
-    - Isilon OneFS clusters alongside TrueNAS and Synology on a fiber network
-    - Automated Isilon failover for disaster recovery
-    - Render farms across on-prem, AWS, and Azure compute
-  tags: [Storage, Networking, Media]
+    - Isilon OneFS clusters alongside TrueNAS and Synology on a high-bandwidth fiber network
+    - Automated Isilon failover for disaster recovery with Superna Eyeglass
+    - VMware, Hyper-V, and Proxmox virtualization; Deadline render farms across on-prem, AWS, and Azure
+    - Built and ran SANs from 60 TB to 145 TB, and 10 edit suites, for agency creative teams
+  tags: [Storage, Networking, Virtualization, Media]

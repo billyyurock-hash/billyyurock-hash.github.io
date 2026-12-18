@@ -29,7 +29,7 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
 
 - **Security and compliance:** Zero Trust, identity and device trust, detection and response, ISO 27001
 - **Infrastructure:** networks, storage, cloud, and the offices people actually work in
-- **Practical AI and automation:** agents, MCP servers, and the governance around them
+- **Practical AI and automation:** agents, MCP servers, Copilot Studio workflows, service desk automation, and the governance around them
 - **Leadership:** IT strategy and roadmaps, vendor and MSP partnerships, and growing a team
 
 ## Where I've worked
@@ -49,8 +49,10 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
 
 <ul class="tags tags-lg">
   <li>Zscaler</li><li>CrowdStrike</li><li>Microsoft Defender XDR</li><li>Purview</li>
+  <li>Rapid7 SIEM</li><li>Automox</li>
   <li>JumpCloud</li><li>Entra ID</li><li>Intune</li><li>Jamf</li><li>NinjaOne</li>
-  <li>Cisco Meraki</li><li>Arista</li><li>FortiGate</li><li>VMware</li><li>Azure</li>
+  <li>Cisco Meraki</li><li>Arista</li><li>FortiGate</li><li>VMware</li><li>Proxmox</li><li>Azure</li>
+  <li>Dell Isilon</li><li>TrueNAS</li><li>Veeam</li>
   <li>Microsoft 365</li><li>Shopify</li><li>SAP S/4HANA Cloud</li><li>Box</li>
   <li>Claude</li><li>ChatGPT</li><li>Copilot Studio</li><li>MCP</li><li>PowerShell</li>
 </ul>

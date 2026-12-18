@@ -9,6 +9,9 @@
     {% for h in p.highlights %}<li>{{ h }}</li>{% endfor %}
   </ul>
   {% endif %}
+  {% if include.full and p.results %}
+  <p class="card-results"><span>Result</span>{{ p.results }}</p>
+  {% endif %}
   {% if p.tags %}
   <ul class="tags" aria-label="Tags">
     {% for t in p.tags %}<li>{{ t }}</li>{% endfor %}

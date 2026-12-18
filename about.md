@@ -17,7 +17,7 @@ I started out in advertising agencies, keeping edit suites, SANs, and render wor
 
 Over 20+ years that grew into owning the whole IT function. Today I'm **Director of IT Operations at [Sol de Janeiro](https://soldejaneiro.com)** (L'Occitane Group), one of the fastest-growing brands in prestige beauty. I look after the roadmap, infrastructure, cybersecurity, identity, SaaS and ecommerce platforms, vendors, and budget, and I lead a hands-on IT team I'm proud of.
 
-Lately I've been spending a lot of time on **practical AI**: running pilots, building agents and MCP servers, and figuring out the guardrails that let a company say "yes" to AI without losing sleep over security.
+Lately most of my time has gone to **security** (vulnerabilities, audits, and assessments) and to **practical AI**: running pilots, building agents and MCP servers, and setting the guardrails that let a company say "yes" to AI without losing sleep over potential attack vectors.
 
 <!--
   Want to make this page more personal? Add a short paragraph here about life

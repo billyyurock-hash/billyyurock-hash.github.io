@@ -26,13 +26,13 @@ web3forms_key: "e1f1274d-53ff-4038-a1b8-02b082bf0bbf"
 
 # Email breach check: the address of your Cloudflare Worker (see
 # workers/breach-check/README.md). Leave empty to keep that tool hidden.
-breach_api: "https://breach-check.breach-check.workers.dev"
+breach_api: "https://api.billyyu.net"
 
 # When you publish, set url to your site's address, for example
 #   url: "https://your-github-username.github.io"
 # Leave baseurl empty if the repository is named your-github-username.github.io.
 # If you use any other repository name, set baseurl to "/that-name".
-url: "https://billyyurock-hash.github.io"
+url: "https://billyyu.net"
 baseurl: ""
 
 # Top navigation, in order.

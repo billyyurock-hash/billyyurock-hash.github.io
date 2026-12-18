@@ -1,6 +1,6 @@
 # Billy Yu — personal website
 
-A small Jekyll site hosted free on GitHub Pages at https://billyyurock-hash.github.io.
+A small Jekyll site hosted free on GitHub Pages at https://billyyu.net (DNS on Cloudflare; the old https://billyyurock-hash.github.io address redirects there).
 
 ## What's where
 

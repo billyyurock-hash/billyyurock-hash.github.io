@@ -5,10 +5,16 @@ main = "src/index.js"
 compatibility_date = "2026-12-01"
 workers_dev = true
 
+# Serve the Worker on the site's own domain, so company web filters that
+# block *.workers.dev addresses don't break the breach check.
+routes = [
+  { pattern = "api.billyyu.net", custom_domain = true }
+]
+
 [vars]
 # Sites allowed to call this Worker (no trailing slash). Add your custom
-# domain here too if you set one up, e.g. "https://billyyu.net".
-ALLOWED_ORIGINS = "https://billyyurock-hash.github.io,http://127.0.0.1:4000"
+# domain here too if you set one up.
+ALLOWED_ORIGINS = "https://billyyu.net,https://www.billyyu.net,https://billyyurock-hash.github.io,http://127.0.0.1:4000"
 
 # Each visitor: 3 checks per minute.
 [[ratelimits]]

@@ -17,7 +17,16 @@ scripts:
 
 <section class="section" aria-label="Contact form">
   <div class="wrap contact-grid">
-    <form class="contact-form" id="contact-form" action="mailto:{{ site.email }}" method="post" enctype="text/plain" data-to="{{ site.email }}" novalidate>
+    {% if site.web3forms_key and site.web3forms_key != "" %}
+    {% comment %} Direct sending through Web3Forms (works without JavaScript too). {% endcomment %}
+    <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-mode="web3forms" data-to="{{ site.email }}" novalidate>
+      <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
+      <input type="hidden" name="from_name" value="{{ site.title }} website">
+      <input type="hidden" name="redirect" value="{{ '/contact/' | absolute_url }}?sent=1">
+      <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+    {% else %}
+    <form class="contact-form" id="contact-form" action="mailto:{{ site.email }}" method="post" enctype="text/plain" data-mode="mailto" data-to="{{ site.email }}" novalidate>
+    {% endif %}
       <div class="field">
         <label for="cf-name">Your name</label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required>
@@ -35,14 +44,25 @@ scripts:
         <textarea id="cf-message" name="message" rows="6" required></textarea>
       </div>
       <p class="form-error" id="cf-error" role="alert" hidden></p>
-      <button class="button solid" type="submit">Open in my email app</button>
+      {% if site.web3forms_key and site.web3forms_key != "" %}
+      <button class="button solid" type="submit" id="cf-submit">Send message</button>
+      <p class="form-note">Your message goes straight to my inbox. I'll reply to the email address you enter.</p>
+      {% else %}
+      <button class="button solid" type="submit" id="cf-submit">Open in my email app</button>
       <p class="form-note">This opens your own email app with your message ready to send. Nothing is sent or stored by this site.</p>
+      {% endif %}
       <div class="form-fallback" id="cf-fallback" hidden>
-        <p><strong>Email app didn't open?</strong> Copy your message and send it to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+        <p id="cf-fallback-text"><strong>Email app didn't open?</strong> Copy your message and send it to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
         <button class="button small" type="button" id="cf-copy">Copy message</button>
         <span class="copy-status" id="cf-copy-status" role="status"></span>
       </div>
     </form>
+    <div class="form-success" id="cf-success" role="status" tabindex="-1" hidden>
+      <p class="kicker">Message sent</p>
+      <h2>Thanks for reaching out.</h2>
+      <p>Your message is on its way to my inbox. I'll get back to you soon.</p>
+      <button class="button small" type="button" id="cf-again">Send another message</button>
+    </div>
 
     <aside class="contact-aside">
       <h2>Elsewhere</h2>

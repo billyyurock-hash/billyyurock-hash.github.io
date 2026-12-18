@@ -18,6 +18,12 @@ author:
 email: williamdyu@icloud.com
 linkedin: https://www.linkedin.com/in/william-yu-1325a8157
 
+# Contact form: your Web3Forms access key (from web3forms.com). Messages from the
+# form are emailed straight to you. Leave empty to fall back to opening the
+# visitor's email app instead. This key is meant to be public: it can only
+# send messages to you.
+web3forms_key: "e1f1274d-53ff-4038-a1b8-02b082bf0bbf"
+
 # When you publish, set url to your site's address, for example
 #   url: "https://your-github-username.github.io"
 # Leave baseurl empty if the repository is named your-github-username.github.io.

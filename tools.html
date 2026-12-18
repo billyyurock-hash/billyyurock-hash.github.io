@@ -1,0 +1,60 @@
+---
+layout: default
+title: Email security check
+permalink: /tools/
+description: Check any domain's email security (DMARC, SPF, DKIM, MTA-STS, DNSSEC) in seconds, with plain-English fixes. A free tool by Billy Yu.
+scripts:
+  - /assets/js/email-check.js
+---
+<div class="wrap page-intro">
+  {% include section-head.html num="03" kicker="Try it" title="Email security check" level="h1" %}
+  <div class="sec-body">
+    <div class="col-main">
+      <p class="lede">Can someone send email pretending to be your company? Enter a domain to see how well it is protected against spoofing and phishing, with a grade and plain-English fixes.</p>
+    </div>
+  </div>
+</div>
+
+<section class="section ec-section" aria-label="Email security check">
+  <div class="wrap">
+    <div class="sec-body">
+      <div class="col-main">
+        <form class="ec-form" id="ec-form" action="{{ '/tools/' | relative_url }}" method="get" novalidate>
+          <div class="field">
+            <label for="ec-domain">Domain</label>
+            <div class="ec-input-row">
+              <input id="ec-domain" name="domain" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="yourcompany.com" required>
+              <button class="button solid" type="submit" id="ec-submit">Check</button>
+            </div>
+          </div>
+          <p class="ec-examples">Try <button type="button" class="ec-example" data-domain="github.com">github.com</button>, <button type="button" class="ec-example" data-domain="paypal.com">paypal.com</button>, or your own company.</p>
+          <p class="form-error" id="ec-error" role="alert"></p>
+        </form>
+
+        <noscript><p class="form-note">This check runs in your browser, so it needs JavaScript turned on.</p></noscript>
+
+        <div class="ec-results" id="ec-results" aria-live="polite"></div>
+
+        <p class="form-note ec-privacy">Lookups run in your browser against Cloudflare's public DNS (1.1.1.1), with Google Public DNS as a backup. They only read records that are already public. Nothing you type is sent to me or stored.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ec-about">
+  <div class="wrap">
+    <div class="sec-body">
+      <div class="col-main prose">
+        <h2 id="ec-about">What it checks</h2>
+        <ul class="ec-legend">
+          <li><strong>DMARC</strong> tells receiving mail servers what to do with mail that fails authentication. Only <code>quarantine</code> or <code>reject</code> actually stops spoofed mail.</li>
+          <li><strong>SPF</strong> lists the servers allowed to send for the domain, and must stay within 10 DNS lookups to work.</li>
+          <li><strong>DKIM</strong> signs outgoing mail so it can't be altered. This tool tries the most common selectors, so a "not found" may just mean a custom one.</li>
+          <li><strong>MTA-STS and TLS reporting</strong> make sure mail to the domain travels encrypted, and report when it doesn't.</li>
+          <li><strong>DNSSEC</strong> protects the DNS records themselves from being forged.</li>
+          <li><strong>BIMI</strong> shows the brand's logo in supporting inboxes, and requires strong DMARC first.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

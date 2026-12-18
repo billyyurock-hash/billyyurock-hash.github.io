@@ -37,6 +37,8 @@ nav:
     url: /about/
   - title: Projects
     url: /projects/
+  - title: Tools
+    url: /tools/
   - title: Resume
     url: /assets/files/William-Yu-Resume.pdf
     download: true

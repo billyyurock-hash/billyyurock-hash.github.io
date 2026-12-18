@@ -57,7 +57,27 @@ main_class: home
 
 <section class="section">
   <div class="wrap">
-    {% include section-head.html num="03" kicker="Experience" title="My resume" %}
+    {% include section-head.html num="03" kicker="Try it" title="Email security check" %}
+    <div class="sec-body">
+      <div class="col-main">
+        <p class="lede">Can someone send email pretending to be your company? Enter a domain to get a security grade and plain-English fixes for DMARC, SPF, DKIM and more.</p>
+        <form class="ec-form home-check" action="{{ '/tools/' | relative_url }}" method="get">
+          <div class="field">
+            <label for="home-domain">Domain</label>
+            <div class="ec-input-row">
+              <input id="home-domain" name="domain" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="yourcompany.com" required>
+              <button class="button solid" type="submit">Check</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {% include section-head.html num="04" kicker="Experience" title="My resume" %}
     <div class="sec-body">
       <div class="col-main">
         <p class="lede">20+ years across advertising, creative production, and consumer brands, from systems administrator to Director of IT Operations.</p>
@@ -69,7 +89,7 @@ main_class: home
 
 <section class="section">
   <div class="wrap cta">
-    <p class="kicker">04 · Get in touch</p>
+    <p class="kicker">05 · Get in touch</p>
     <h2>Have a question, or something to build?</h2>
     <a class="button" href="{{ '/contact/' | relative_url }}">Send me a note</a>
   </div>

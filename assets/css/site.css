@@ -325,6 +325,46 @@ p { margin: 0 0 1.2em; }
 .cta { text-align: center; padding: 120px 0 20px; }
 .cta h2 { font: 400 italic clamp(2rem, 4.6vw, 3.4rem)/1.2 var(--display); margin-bottom: .8em; }
 
+/* ---------- Email security check (tools) ---------- */
+.ec-section { padding-top: 40px; }
+.ec-input-row { display: flex; gap: 18px; align-items: end; }
+.ec-input-row input { flex: 1; min-width: 0; font-size: 1.25rem; }
+.ec-examples { font-size: .9rem; color: var(--muted); margin: -14px 0 10px; }
+.ec-example { background: none; border: 0; padding: 0; color: var(--teal); font: inherit; cursor: pointer; border-bottom: 1px solid transparent; }
+.ec-example:hover { border-bottom-color: var(--teal); }
+.ec-results { margin-top: 30px; }
+.ec-summary { display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center; padding: 34px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); scroll-margin-top: 110px; }
+.ec-grade { font: 900 clamp(6rem, 12vw, 9rem)/.8 var(--display); min-width: 1.1em; text-align: center; }
+.ec-verdict { font: 700 clamp(1.4rem, 2.6vw, 1.9rem)/1.3 var(--display); margin: 0 0 .4em; }
+.ec-verdict:focus { outline: none; }
+.ec-score { margin: 0; font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; color: var(--teal); }
+.ec-summary .form-note { margin-top: 14px; }
+.ec-checks { list-style: none; margin: 0; padding: 0; }
+.ec-check { padding: 26px 0 26px 22px; border-bottom: 1px solid var(--line); border-left: 2px solid var(--line); }
+.ec-check.is-pass { border-left-color: var(--teal); }
+.ec-check.is-warn { border-left-color: #d9b45f; }
+.ec-check.is-fail { border-left-color: #e07a6a; }
+.ec-check-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+.ec-check-title { font: 700 1.2rem/1.3 var(--display); margin: 0; }
+.ec-badge { font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.is-pass .ec-badge { color: var(--teal); }
+.is-warn .ec-badge { color: #d9b45f; }
+.is-fail .ec-badge { color: #e9978a; }
+.ec-check-summary { margin: 0 0 12px; font-size: .95rem; }
+.ec-record { margin: 0 0 12px; padding: 12px 14px; background: var(--bg-deep); border: 1px solid var(--line); color: var(--ink); font: .8rem/1.6 var(--mono); white-space: pre-wrap; word-break: break-all; }
+.ec-fix { margin: 0; font-size: .92rem; color: var(--ink); }
+.ec-fix span { display: inline-block; margin-right: 12px; font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: var(--teal); }
+.ec-share { margin-top: 30px; }
+.ec-privacy { margin-top: 40px; }
+.ec-legend li { margin-bottom: .7em; }
+.home-check { margin-top: 10px; }
+.home-check .ec-input-row input { font-size: 1.1rem; }
+@media (max-width: 640px) {
+  .ec-input-row { flex-direction: column; align-items: stretch; }
+  .ec-summary { grid-template-columns: 1fr; gap: 12px; }
+  .ec-grade { text-align: left; }
+}
+
 /* ---------- Footer ---------- */
 .site-footer { margin-top: 140px; border-top: 1px solid var(--line); background: var(--bg-deep); }
 .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 22px; padding-top: 56px; padding-bottom: 48px; text-align: center; }

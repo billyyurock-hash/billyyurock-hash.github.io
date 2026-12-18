@@ -29,7 +29,7 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
 
 - **Security and compliance:** Zero Trust, identity and device trust, detection and response, ISO 27001
 - **Infrastructure:** networks, storage, cloud, and the offices people actually work in
-- **Practical AI and automation:** agents, MCP servers, Copilot Studio workflows, service desk automation, and the governance around them
+- **Practical AI and automation:** agentic workflows with Copilot, Grok-Bot, custom skills built in Claude, custom MCP servers, security operations automation, and the governance around them
 - **Leadership:** IT strategy and roadmaps, vendor and MSP partnerships, and growing a team
 
 ## Where I've worked

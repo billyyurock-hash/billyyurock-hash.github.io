@@ -51,7 +51,7 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
   <li>Zscaler</li><li>CrowdStrike</li><li>Microsoft Defender XDR</li><li>Purview</li>
   <li>Rapid7 SIEM</li><li>Automox</li>
   <li>JumpCloud</li><li>Entra ID</li><li>Intune</li><li>Jamf</li><li>NinjaOne</li>
-  <li>Cisco Meraki</li><li>Arista</li><li>FortiGate</li><li>VMware</li><li>Proxmox</li><li>Azure</li>
+  <li>Cisco Meraki</li><li>Arista</li><li>FortiGate</li><li>pfSense</li><li>VMware</li><li>Proxmox</li><li>Azure</li>
   <li>Dell Isilon</li><li>TrueNAS</li><li>Veeam</li>
   <li>Microsoft 365</li><li>Shopify</li><li>SAP S/4HANA Cloud</li><li>Box</li>
   <li>Claude</li><li>ChatGPT</li><li>Copilot Studio</li><li>MCP</li><li>PowerShell</li>

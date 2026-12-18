@@ -57,6 +57,6 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
 
 Want the details? <a href="{{ site.resume_pdf | relative_url }}" download>Download my resume (PDF)</a>, [get in touch]({{ '/contact/' | relative_url }}), or find me on [LinkedIn]({{ site.linkedin }}).
 
-    </div>
+</div>
   </div>
 </div>

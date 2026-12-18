@@ -6,3 +6,7 @@ _site/
 vendor/
 Gemfile.lock
 .DS_Store
+
+# Cloudflare Wrangler local state
+.wrangler/
+node_modules/

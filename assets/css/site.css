@@ -334,7 +334,7 @@ p { margin: 0 0 1.2em; }
 .ec-example:hover { border-bottom-color: var(--teal); }
 .ec-results { margin-top: 30px; }
 .ec-summary { display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center; padding: 34px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); scroll-margin-top: 110px; }
-.ec-grade { font: 900 clamp(6rem, 12vw, 9rem)/.8 var(--display); min-width: 1.1em; text-align: center; }
+.ec-grade { font: 900 clamp(6rem, 12vw, 9rem)/.8 var(--display); min-width: 1.1em; text-align: center; font-variant-numeric: lining-nums; }
 .ec-verdict { font: 700 clamp(1.4rem, 2.6vw, 1.9rem)/1.3 var(--display); margin: 0 0 .4em; }
 .ec-verdict:focus { outline: none; }
 .ec-score { margin: 0; font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; color: var(--teal); }
@@ -364,6 +364,22 @@ p { margin: 0 0 1.2em; }
   .ec-summary { grid-template-columns: 1fr; gap: 12px; }
   .ec-grade { text-align: left; }
 }
+
+/* Tool switcher, password and breach checks */
+.tool-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 34px 0 0; padding: 0; }
+.tool-nav a { font-size: .68rem; letter-spacing: .28em; text-transform: uppercase; color: var(--muted); padding-bottom: 6px; border-bottom: 1px solid transparent; }
+.tool-nav a:hover { color: var(--teal); }
+.tool-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--teal); }
+.pw-toggle { align-self: end; }
+.ec-tips { margin: 6px 0 0; padding-left: 1.2em; font-size: .93rem; }
+.ec-tips li { margin-bottom: .5em; }
+.bc-consent { display: flex; gap: 10px; align-items: center; margin: -14px 0 10px; font-size: .9rem; color: var(--text); cursor: pointer; }
+.bc-consent input { accent-color: var(--teal); width: 16px; height: 16px; }
+.bc-classes { margin-top: 4px; }
+.bc-classes li.is-serious { color: #e9978a; }
+.bc-tips { margin-top: 34px; padding: 26px 28px; border: 1px solid var(--line); background: var(--surface); }
+.bc-attribution { margin-top: 10px; }
+.home-more { margin-top: 18px; }
 
 /* ---------- Footer ---------- */
 .site-footer { margin-top: 140px; border-top: 1px solid var(--line); background: var(--bg-deep); }

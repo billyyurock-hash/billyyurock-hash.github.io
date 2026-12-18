@@ -1,0 +1,10 @@
+{% comment %} Switcher between the tools on the Tools pages. {% endcomment %}
+<nav class="tool-nav" aria-label="Tools">
+  <ul>
+    <li><a href="{{ '/tools/' | relative_url }}"{% if page.url == '/tools/' %} aria-current="page"{% endif %}>Email security check</a></li>
+    <li><a href="{{ '/tools/password-check/' | relative_url }}"{% if page.url == '/tools/password-check/' %} aria-current="page"{% endif %}>Password leak check</a></li>
+    {% if site.breach_api and site.breach_api != "" %}
+    <li><a href="{{ '/tools/breach-check/' | relative_url }}"{% if page.url == '/tools/breach-check/' %} aria-current="page"{% endif %}>Email breach check</a></li>
+    {% endif %}
+  </ul>
+</nav>

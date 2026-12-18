@@ -1,0 +1,46 @@
+---
+layout: default
+title: Email breach check
+permalink: /tools/breach-check/
+description: Check whether your email address appears in known data breaches, with data from Have I Been Pwned. A free tool by Billy Yu.
+scripts:
+  - /assets/js/breach-check.js
+---
+<div class="wrap page-intro">
+  {% include section-head.html num="03" kicker="Try it" title="Email breach check" level="h1" %}
+  <div class="sec-body">
+    <div class="col-main">
+      <p class="lede">Has your email address been caught up in a data breach? See which breaches it appears in, when they happened, and what kinds of data were exposed.</p>
+      {% include tool-nav.html %}
+    </div>
+  </div>
+</div>
+
+<section class="section ec-section" aria-label="Email breach check">
+  <div class="wrap">
+    <div class="sec-body">
+      <div class="col-main">
+        {% if site.breach_api and site.breach_api != "" %}
+        <form class="ec-form" id="bc-form" data-api="{{ site.breach_api }}" novalidate>
+          <div class="field">
+            <label for="bc-email">Your email address</label>
+            <div class="ec-input-row">
+              <input id="bc-email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required>
+              <button class="button solid" type="submit" id="bc-submit">Check</button>
+            </div>
+          </div>
+          <label class="bc-consent"><input type="checkbox" id="bc-own" required> This is my own email address.</label>
+          <p class="form-error" id="bc-error" role="alert"></p>
+        </form>
+        <noscript><p class="form-note">This check needs JavaScript turned on.</p></noscript>
+        <div class="ec-results" id="bc-results" aria-live="polite"></div>
+        {% else %}
+        <p class="form-note">This tool isn't switched on yet.</p>
+        {% endif %}
+
+        <p class="form-note ec-privacy">Your address is sent through a small service I run on Cloudflare to <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, which searches its breach records. It isn't stored or logged, and you'll only see breach names and the kinds of data involved, never the data itself. Breaches of a sensitive nature are never shown.</p>
+        <p class="form-note bc-attribution">Breach data from <a href="https://haveibeenpwned.com">Have I Been Pwned</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,32 @@
+# Cloudflare Worker that proxies email breach lookups to Have I Been Pwned,
+# so the API key never reaches visitors' browsers. See README.md.
+name = "breach-check"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+# Sites allowed to call this Worker (no trailing slash). Add your custom
+# domain here too if you set one up, e.g. "https://billyyu.net".
+ALLOWED_ORIGINS = "https://billyyurock-hash.github.io,http://127.0.0.1:4000"
+
+# Each visitor: 3 checks per minute.
+[[ratelimits]]
+name = "PER_IP"
+namespace_id = "1001"
+[ratelimits.simple]
+limit = 3
+period = 60
+
+# Everyone together: 10 per minute, the limit of HIBP's cheapest plan (Core 1).
+# Raise it if you move to a bigger plan.
+[[ratelimits]]
+name = "GLOBAL"
+namespace_id = "1002"
+[ratelimits.simple]
+limit = 10
+period = 60
+
+# Don't keep request logs, so no email addresses are recorded.
+[observability]
+enabled = false

@@ -11,11 +11,10 @@
       {% for item in site.nav %}
       {% assign active = false %}
       {% if page.url == item.url %}{% assign active = true %}{% endif %}
-      {% if item.url == '/blog/' and page.layout == 'post' %}{% assign active = true %}{% endif %}
       <li>
-        <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>
+        <a href="{{ item.url | relative_url }}"{% if item.download %} download type="application/pdf"{% endif %}{% if active %} aria-current="page"{% endif %}>
           <span class="menu-num" aria-hidden="true">0{{ forloop.index }}</span>
-          <span class="menu-label">{{ item.title }}</span>
+          <span class="menu-label">{{ item.title }}</span>{% if item.download %}<span class="visually-hidden"> (PDF download)</span>{% endif %}
         </a>
       </li>
       {% endfor %}

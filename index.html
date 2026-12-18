@@ -22,7 +22,7 @@ main_class: home
     <div class="sec-body">
       <div class="col-main">
         <p class="lede">I'm Director of IT Operations at Sol de Janeiro. For 20+ years I've worked where technology meets creative and consumer businesses: security, infrastructure, identity, and lately, putting AI to work safely.</p>
-        <p>I started out in advertising agencies keeping edit suites and storage running on deadline. Today I lead IT for one of the fastest-growing brands in prestige beauty. This site is where I share what I've built and what I'm learning along the way.</p>
+        <p>I started out in advertising agencies keeping edit suites and storage running on deadline. Today I lead IT for one of the fastest-growing brands in prestige beauty. This site is where I share what I've built.</p>
         <div class="actions">
           <a class="more" href="{{ '/about/' | relative_url }}">Read more</a>
         </div>
@@ -57,10 +57,13 @@ main_class: home
 
 <section class="section">
   <div class="wrap">
-    {% include section-head.html num="03" kicker="Journal" title="Latest writing" %}
-    {% assign recent = site.posts | slice: 0, 3 %}
-    {% include post-list.html posts=recent %}
-    <div class="actions"><a class="more" href="{{ '/blog/' | relative_url }}">All posts</a></div>
+    {% include section-head.html num="03" kicker="Experience" title="My resume" %}
+    <div class="sec-body">
+      <div class="col-main">
+        <p class="lede">20+ years across advertising, creative production, and consumer brands, from systems administrator to Director of IT Operations.</p>
+        <div class="actions"><a class="button" href="{{ site.resume_pdf | relative_url }}" download type="application/pdf">Download resume (PDF)</a></div>
+      </div>
+    </div>
   </div>
 </section>
 

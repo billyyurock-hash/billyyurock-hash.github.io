@@ -7,8 +7,8 @@ title: Billy Yu
 tagline: IT leader in New York
 description: >-
   Billy Yu is an IT leader in New York with 20+ years building and running
-  IT for fast-growing consumer and creative brands. Projects, notes, and
-  what I'm learning about security, infrastructure, and practical AI.
+  IT for fast-growing consumer and creative brands, across security,
+  infrastructure, and practical AI.
 lang: en
 
 author:
@@ -31,19 +31,15 @@ nav:
     url: /about/
   - title: Projects
     url: /projects/
-  - title: Blog
-    url: /blog/
+  - title: Resume
+    url: /assets/files/William-Yu-Resume.pdf
+    download: true
   - title: Contact
     url: /contact/
 
-# Blog posts: every file in _posts gets the post layout automatically.
-permalink: /blog/:year/:month/:title/
-defaults:
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: post
+# The resume PDF linked from the menu, footer, home and About pages.
+# To update it, replace this file (keep the same name) and push.
+resume_pdf: /assets/files/William-Yu-Resume.pdf
 
 markdown: kramdown
 kramdown:
@@ -51,12 +47,8 @@ kramdown:
   syntax_highlighter: rouge
 
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-
-feed:
-  path: feed.xml
 
 exclude:
   - README.md

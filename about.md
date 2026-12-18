@@ -17,7 +17,7 @@ I started out in advertising agencies, keeping edit suites, SANs, and render wor
 
 Over 20+ years that grew into owning the whole IT function. Today I'm **Director of IT Operations at [Sol de Janeiro](https://soldejaneiro.com)** (L'Occitane Group), one of the fastest-growing brands in prestige beauty. I look after the roadmap, infrastructure, cybersecurity, identity, SaaS and ecommerce platforms, vendors, and budget, and I lead a hands-on IT team I'm proud of.
 
-Lately I've been spending a lot of time on **practical AI**: running pilots, building agents and MCP servers, and figuring out the guardrails that let a company say "yes" to AI without losing sleep over security. This site is where I share what I'm learning about that and everything else.
+Lately I've been spending a lot of time on **practical AI**: running pilots, building agents and MCP servers, and figuring out the guardrails that let a company say "yes" to AI without losing sleep over security.
 
 <!--
   Want to make this page more personal? Add a short paragraph here about life
@@ -55,7 +55,7 @@ Lately I've been spending a lot of time on **practical AI**: running pilots, bui
   <li>Claude</li><li>ChatGPT</li><li>Copilot Studio</li><li>MCP</li><li>PowerShell</li>
 </ul>
 
-Want the details? I'm happy to share my full resume. [Get in touch]({{ '/contact/' | relative_url }}) or find me on [LinkedIn]({{ site.linkedin }}).
+Want the details? <a href="{{ site.resume_pdf | relative_url }}" download>Download my resume (PDF)</a>, [get in touch]({{ '/contact/' | relative_url }}), or find me on [LinkedIn]({{ site.linkedin }}).
 
     </div>
   </div>
